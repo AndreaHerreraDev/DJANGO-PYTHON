@@ -1,0 +1,26 @@
+<!--para que sirve?
+para llamar y reutilizar codigo y poner otros templates-->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+   <title>MiWeb</title> <!--Lo llamo mi web-->
+</head>
+<body>
+     <!--Realizo una navegación básica-->
+
+<nav style="background:#eee; padding:10px;">
+   <a href="/">Home</a> |
+   <a href="/about/">About</a> | <!-- tiene 4 urls para ir al home, about, etc-->
+   <a href="/blog/">Blog</a> |<!-- la base es siempre mostrar un menú de nav-->
+   <a href="/contacto/">Contacto</a>
+</nav>
+
+<hr>
+
+{% block content %}  <!---->
+{% endblock %}
+
+</body>
+</html>
